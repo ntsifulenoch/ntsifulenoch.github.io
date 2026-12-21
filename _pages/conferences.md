@@ -4,15 +4,10 @@ title: "Conferences"
 description: "Conference, seminar and workshop presentations by Enoch Ntsiful."
 ---
 
-## Upcoming
-
-<ul class="dated">
-  <li><span class="dated__when">Dec 2026</span><span>SAEe 2026, Simposio de la Asociación Española de Economía, Universidad de Las Palmas de Gran Canaria, Spain<span class="dated__paper">Paper: <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em></span></span></li>
-</ul>
-
 ## 2026
 
 <ul class="dated">
+  <li><span class="dated__when">Dec 2026</span><span>SAEe 2026, Simposio de la Asociación Española de Economía, Universidad de Las Palmas de Gran Canaria, Spain<span class="dated__paper">Paper: <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em></span></span></li>
   <li><span class="dated__when">Oct 2026</span><span>3rd Early Career Workshop on Applied Environmental &amp; Climate Change Economics (AECCE), Università di Urbino Carlo Bo, Italy<span class="dated__paper">Paper: <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em></span></span></li>
   <li><span class="dated__when">May 2026</span><span>Energy thematic day, Université Côte d'Azur, Nice, France<span class="dated__paper">Paper: <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em></span></span></li>
   <li><span class="dated__when">May 2026</span><span>Scientific Conference for the Creation of Sustainable Social Scenarios, Hub en Sostenibilitat Global, University of Barcelona · <a href="/media/#video">video</a><span class="dated__paper">Paper: <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em></span></span></li>

@@ -7,11 +7,10 @@ description: "Recent and upcoming talks, awards and policy writing by Enoch Ntsi
 Recent and upcoming talks, awards and policy writing.
 
 <ul class="dated">
-  <li><span class="dated__when">Dec 2026</span><span>Presenting <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em> at SAEe 2026, Universidad de Las Palmas de Gran Canaria. <span class="status">Upcoming</span></span></li>
+  <li><span class="dated__when">Dec 2026</span><span>Presented <em>Large-Scale Evidence on the Benefits from Off-Grid Technologies</em> at SAEe 2026, the Simposio de la Asociación Española de Economía, Universidad de Las Palmas de Gran Canaria.</span></li>
   <li><span class="dated__when">Nov 2026</span><span>Our policy brief <em>Unlocking Climate Adaptation at COP31</em>, with François Cohen and Patrick Fahr, is published in <em>Les Cahiers Territoires, Environnements, Risques &amp; Résilience</em>.</span></li>
   <li><span class="dated__when">Oct 2026</span><span>Op-ed in the newspaper <em>Ara</em>, with François Cohen and Patrick Fahr: <a href="https://empreses.ara.cat/opinio/l-adaptacio-canvi-climatic-prioritat-cop_129_5879985.html"><em>L'adaptació al canvi climàtic, una prioritat per a la COP</em></a>, ahead of our COP31 brief.</span></li>
   <li><span class="dated__when">Oct 2026</span><span>Presented the off-grid paper at the 3rd Early Career Workshop on Applied Environmental &amp; Climate Change Economics (AECCE), Università di Urbino Carlo Bo, Italy.</span></li>
   <li><span class="dated__when">Sep 2026</span><span>Talk for PhD students at KNUST, <em>Practical steps toward a reproducible research</em>, based on UB's BESTEPS guide. <a href="/teaching/#guest-talks-and-mentoring">Details</a></span></li>
-  <li><span class="dated__when">May 2026</span><span>Talk on off-grid technologies at UB's Global Sustainability Hub. <a href="/media/#video">Video</a></span></li>
 </ul>
 
